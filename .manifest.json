@@ -1,0 +1,41 @@
+{
+  "idea": {
+    "title": "Show HN: Open-source calculator for \"will my GPU run this LLM?\"",
+    "source_url": "https://jaeseok614.github.io/llm-gpu-checker-ko/",
+    "source_platform": "Hacker News Show HN",
+    "description": "Build a simple online calculator that estimates whether a given GPU can run a specific Large Language Model (LLM) based on its specifications and the model's memory requirements.",
+    "suggested_language": "HTML, CSS, JavaScript"
+  },
+  "spec": {
+    "name": "LLM GPU Checker",
+    "slug": "llm-gpu-checker",
+    "language": "HTML, CSS, JavaScript",
+    "description": "Build a simple online calculator that estimates whether a given GPU can run a specific Large Language Model (LLM) based on its specifications and the model's memory requirements.",
+    "problem": "Helping developers understand the hardware requirements for running LLMs efficiently.",
+    "files": [
+      {
+        "path": "index.html",
+        "purpose": "main web page"
+      },
+      {
+        "path": "styles.css",
+        "purpose": "styles for the web page"
+      },
+      {
+        "path": "script.js",
+        "purpose": "logic for the calculator"
+      }
+    ]
+  },
+  "checks": [
+    {
+      "file": "script.js",
+      "tool": "node --check",
+      "ok": true,
+      "error": ""
+    }
+  ],
+  "engine": "ollama (qwen2.5-coder:3b)",
+  "generated_at": "2026-08-24 12:02:23",
+  "project_dir": "c:\\projects saad\\code cladu poject\\projt gent\\generated\\llm-gpu-checker"
+}

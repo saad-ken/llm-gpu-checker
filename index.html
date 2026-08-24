@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LLM GPU Checker</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>LLM GPU Checker</h1>
+    <p>Estimate whether a given GPU can run a specific Large Language Model (LLM) based on its specifications and the model's memory requirements.</p>
+
+    <form id="gpuCheckForm">
+        <div>
+            <label for="gpuType">GPU Type:</label>
+            <input type="text" id="gpuType" name="gpuType" required>
+        </div>
+        <div>
+            <label for="gpuMemory">GPU Memory (MB):</label>
+            <input type="number" id="gpuMemory" name="gpuMemory" required>
+        </div>
+        <div>
+            <label for="modelMemory">Model Memory (MB):</label>
+            <input type="number" id="modelMemory" name="modelMemory" required>
+        </div>
+        <div>
+            <button type="submit">Check GPU</button>
+        </div>
+    </form>
+
+    <div id="result"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
